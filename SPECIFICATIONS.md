@@ -2,7 +2,7 @@
 
 **Team name:** [TEAM NAME]
 
-**Team members:** [First Last], [First Last], [First Last], [First Last]
+**Team members:** Landon Holland, [First Last], [First Last], [First Last]
 
 **GitHub repository:** https://github.com/landonholl/cs456-calendar-webapp
 
