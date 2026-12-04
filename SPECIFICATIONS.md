@@ -2,7 +2,7 @@
 
 **Team name:** [TEAM NAME]
 
-**Team members:** Landon Holland, [First Last], [First Last], [First Last]
+**Team members:** Wyatt A. Wright, Mitchel Mata, Landon Holland, Josh Luka
 
 **GitHub repository:** https://github.com/landonholl/cs456-calendar-webapp
 
