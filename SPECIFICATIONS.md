@@ -1,6 +1,6 @@
 # Datebook: Security Specifications
 
-**Team name:** [TEAM NAME]
+**Team name:** teamdev
 
 **Team members:** Wyatt A. Wright, Mitchel Mata, Landon Holland, Josh Luka
 
