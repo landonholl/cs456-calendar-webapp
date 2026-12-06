@@ -29,16 +29,17 @@ The first run creates a virtual environment in `.venv` and installs the dependen
 ```
 (If you get "permission denied", run `sh setup.sh`.)
 
-**Windows** (Command Prompt or PowerShell)
+**Windows** (PowerShell or Command Prompt)
 ```bat
-setup.bat
+.\setup.bat
 ```
+(PowerShell needs the `.\` in front; without it you get "setup.bat is not recognized".)
 
 Then open **http://localhost:8000**. Stop the server with Ctrl+C.
 
 ### Manual setup (any OS)
 ```bash
-python3 -m venv .venv
+python3 -m venv .venv               # Windows: py -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python run.py
@@ -47,9 +48,9 @@ python run.py
 ### Useful options
 | Command | Effect |
 |---|---|
-| `./setup.sh --reset` / `setup.bat --reset` | Delete the database and re-seed the accounts and events |
+| `./setup.sh --reset` / `.\setup.bat --reset` | Delete the database and re-seed the accounts and events |
 | `./setup.sh --port 8080` | Use a different port |
-| `IDLE_TIMEOUT_SECONDS=60 ./setup.sh` | Shorter idle timeout for testing (Windows: `set IDLE_TIMEOUT_SECONDS=60` first) |
+| `IDLE_TIMEOUT_SECONDS=60 ./setup.sh` | Shorter idle timeout for testing (Windows PowerShell: `$env:IDLE_TIMEOUT_SECONDS=60` first; Command Prompt: `set IDLE_TIMEOUT_SECONDS=60`) |
 
 Other settings (environment variables, defaults in brackets): `ABSOLUTE_TIMEOUT_SECONDS` [28800],
 `MAX_LOGIN_FAILURES` [5], `LOCKOUT_SECONDS` [900], `COOKIE_SECURE` [0; set to 1 when serving over HTTPS].
